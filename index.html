@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>System Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>🌙 System</h2>
+    <button onclick="showPage('dashboard')">Dashboard</button>
+    <button onclick="showPage('alters')">Alters</button>
+    <button onclick="showPage('journal')">Journal</button>
+</div>
+
+<div class="main">
+
+<div id="dashboard" class="card">
+    <h2>Currently Fronting</h2>
+    <div id="frontCard">
+        <div class="avatar" id="frontAvatar">?</div>
+        <div>
+            <p id="frontName">Nobody fronting</p>
+            <p class="sub">Tap an alter to front</p>
+        </div>
+    </div>
+</div>
+
+<div id="alters" class="card">
+    <h2>System Members</h2>
+    <div id="alterList"></div>
+
+    <div class="addAlter">
+        <input id="alterNameInput" placeholder="New alter name">
+        <button onclick="addAlter()">Add</button>
+    </div>
+</div>
+
+<div id="journal" class="card">
+    <h2>System Journal</h2>
+    <textarea id="journalBox" placeholder="Write something..."></textarea>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
